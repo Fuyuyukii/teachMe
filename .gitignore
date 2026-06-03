@@ -1,0 +1,10 @@
+# Dados pessoais de aprendizado — não versionar
+data/
+
+# Settings locais (caminhos absolutos da máquina, permissões)
+.claude/settings.local.json
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+desktop.ini
